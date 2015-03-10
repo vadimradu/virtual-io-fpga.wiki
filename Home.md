@@ -6,4 +6,4 @@ It implements a number of 8bit registers that can be read or written from the ho
 
 ## Module overview
 
-` page completion is in progress'
+` page completion is in progress`
